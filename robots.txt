@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://malin920726-spec.github.io/support-ansan-guide/sitemap.xml
